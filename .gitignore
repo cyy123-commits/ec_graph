@@ -16,6 +16,5 @@ build/
 *.swo
 
 # 数据 & 日志
-data/
 logs/
 checkpoints/
